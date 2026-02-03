@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">Admin</h2>
+        <ul class="menu">
+            <li class="active">Dashboard</li>
+            <li>Users</li>
+            <li>Analytics</li>
+            <li>Reports</li>
+            <li>Settings</li>
+            <li>Logout</li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+        
+        <!-- Top Navbar -->
+        <header class="topbar">
+            <h1>Dashboard</h1>
+            <div class="profile">
+                <img src="https://i.pravatar.cc/40" alt="profile">
+                <span>Admin</span>
+            </div>
+        </header>
+
+        <!-- Cards Section -->
+        <section class="cards">
+            <div class="card">
+                <h3>Total Users</h3>
+                <p>1,245</p>
+            </div>
+            <div class="card">
+                <h3>Revenue</h3>
+                <p>₹ 85,000</p>
+            </div>
+            <div class="card">
+                <h3>Orders</h3>
+                <p>320</p>
+            </div>
+            <div class="card">
+                <h3>Pending Issues</h3>
+                <p>14</p>
+            </div>
+        </section>
+
+        <!-- Table Section -->
+        <section class="table-section">
+            <h2>Recent Users</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Status</th>
+                        <th>Role</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Mansi</td>
+                        <td>mansi@gmail.com</td>
+                        <td class="active-status">Active</td>
+                        <td>Admin</td>
+                    </tr>
+                    <tr>
+                        <td>Aarav</td>
+                        <td>aarav@gmail.com</td>
+                        <td class="inactive-status">Inactive</td>
+                        <td>User</td>
+                    </tr>
+                    <tr>
+                        <td>Neha</td>
+                        <td>neha@gmail.com</td>
+                        <td class="active-status">Active</td>
+                        <td>Editor</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+</body>
+</html>
